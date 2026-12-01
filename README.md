@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This project is deprecated and unmaintained. It might contain security flaws. Do not use it in productive scenarios.
+> Retirement of the Azure extension integration is tracked in [gardener/gardener-extension-provider-azure#1691](https://github.com/gardener/gardener-extension-provider-azure/pull/1691).
+
 # Gardener Remedy Controllers
 
 Gardener remedy controllers are special controllers that attempt to detect and remedy specific issues on certain platforms. They are intended to be deployed as part of the Shoot control plane alongside other platform-specific control plane components, such as the cloud controller manager. Since issues and corresponding remedies are platform-specific, there are different remedy controllers for the different platforms. The following remedy controllers exist currently:
